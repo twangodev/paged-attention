@@ -27,8 +27,8 @@ Run [batched serving workloads](bench/workloads/README.md) to record real Qwen o
 
 ## layout
 
-```
-src/            one header + source per piece 
+```text
+src/            one header + source per piece
 tests/          test_<piece>, gpu pieces checked against attention_cpu
 bench/          kernel benchmarks + plots
 visualizer/     browser cache trace viewer
